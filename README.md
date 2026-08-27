@@ -3,7 +3,11 @@
 
 
 [my lovely <3](https://github.com/MEATGRlNDER) 
-<p align="center">   <details>
+<p align="center">  
+<a href="https://github.com/MEATGRlNDER"><img src="RELATIVE_PATH_TO_></img></a>
+ 
+ 
+ <details>
 <summary> stuff i like </summary
 <ul><li>RICK AND MORTY</li>
  <li>HANNIBAL</li>
