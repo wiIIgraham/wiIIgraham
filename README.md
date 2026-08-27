@@ -2,9 +2,9 @@
 <img width="6000" height="2000" alt="1000006310" src="https://github.com/user-attachments/assets/c204e8ca-ded3-4d91-ab10-a54469cf379b" />
 
 
-[my lovely <3](https://github.com/MEATGRlNDER) 
 <p align="center">  
-<a href="https://github.com/MEATGRlNDER"><img src="RELATIVE_PATH_TO_></img></a>
+<a href="https://github.com/MEATGRlNDER"><img width="200" height="100" alt="1000006315" src="https://github.com/user-attachments/assets/213fb439-069b-4aa8-9821-40b4eb686911" />
+</img></a>
  
  
  <details>
