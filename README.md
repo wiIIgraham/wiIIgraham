@@ -3,33 +3,12 @@
 
 
 <p align="center">  
-<a href="https://github.com/MEATGRlNDER"><img width="200" height="100" alt="1000006315" src="https://github.com/user-attachments/assets/213fb439-069b-4aa8-9821-40b4eb686911" />
+<a href="https://github.com/MEATGRlNDER"><img width="200" height="100" alt="1000006315" src="https://github.com/user-attachments/assets/213fb439-069b-4aa8-9821-40b4eb686911" />  
+</img></a>
+<a href="https://spaceadventures.atabook.org/"><img width="200" height="100" alt="1000006317" src="https://github.com/user-attachments/assets/f4500ddf-de51-4618-a825-9cc1af83dd6d" />
 </img></a>
  
  
- <details>
-<summary> stuff i like </summary
-<ul><li>RICK AND MORTY</li>
- <li>HANNIBAL</li>
-<li>NINAH</li>
-<li>FIGHT CLUB</li>
-<li>RESIDENT EVIL</li></ul>
-<li>AMERICAN PSYCHO</li>
-<li>FALLOUT NEW VEGAS</li></ul>
-<li>EDDSWORLD</li></ul>
-<li>OUTLAST</li></ul>
-<li>CASTLE CRASHERS</li></ul>
-<li>CALL OF DUTY</li></ul>
-<li>POKÈMON</li></ul>
-<li>MARVEL</li></ul>
-<li>PEACEMAKER</li></ul>
-<li>THE BOYS</li></ul>
-<li>AQUA TEEN HUNGE FORCE</li></ul>
-<li>FUTURAMA</li></ul>
-<li>DOOM PATROL</li></ul>
-
-   
-</details>
 
 
 
